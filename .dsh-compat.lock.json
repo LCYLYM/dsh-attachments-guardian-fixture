@@ -179,6 +179,31 @@
         "revision": "deepseek-public-2026-08-21",
         "known": false
       }
+    },
+    "0.2.3-alpha.4": {
+      "status": "BLOCKED",
+      "input_fingerprint": "f2dabb7539eb10d48676eb82c4c53b8e7df2671e6330d91fdb1e57669750585c",
+      "route_fingerprint": "e3b3ba05dc17aaf6e7e9b09484aae5733da503811fb724d81f9b48d59edccb25",
+      "candidate_smoke": {
+        "status": "BLOCKED",
+        "attempts": 0,
+        "error": {
+          "code": "DSH_SESSION_PROTOCOL_UNSUPPORTED",
+          "message": "DSH 的隔离启动、认证或 Session 协议检查未通过；尚不能归因于模型供应商。",
+          "diagnostic": "{\"legacyCode\":\"DSH_RPC_HTTP\",\"currentCode\":\"DSH_RPC_HTTP\",\"legacyHttpStatus\":404,\"currentHttpStatus\":404}"
+        }
+      },
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 0,
+        "sessionFiles": 0
+      },
+      "active_ms": 8434,
+      "automatic_repair_used": false
     }
   }
 }
